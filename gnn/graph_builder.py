@@ -23,6 +23,10 @@ def load_utm_graph() -> nx.MultiDiGraph:
 	if _UTM_GRAPH_PATH.exists():
 		return ox.load_graphml(_UTM_GRAPH_PATH)
 
+	import os
+	if os.environ.get("RENDER") == "true":
+		raise RuntimeError("Bangalore graph artifact missing from deployment.")
+
 	raw = ox.graph_from_place(
 		"Bangalore, India",
 		simplify=True,

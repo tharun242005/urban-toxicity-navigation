@@ -43,6 +43,7 @@ router/rust_astar/target/
 *.npz
 *.parquet
 data/graphs/
+!data/graphs/bangalore_utm.graphml
 *.json
 !package.json
 !tsconfig.json

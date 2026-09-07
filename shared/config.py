@@ -53,11 +53,5 @@ class Settings(BaseSettings):
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-	settings = Settings()
-	if not settings.aqicn_token or settings.aqicn_token == "your_token_here":
-		raise ValueError(
-			"Invalid AQICN_TOKEN in .env. Set AQICN_TOKEN to a real token in the "
-			"repository root .env file."
-		)
-	return settings
+	return Settings()
 
