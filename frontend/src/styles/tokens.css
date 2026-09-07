@@ -1,0 +1,118 @@
+/* ============================================================
+   DESIGN TOKENS
+   Two complete themes: dark (default) and light.
+   Switch via: document.documentElement.dataset.theme
+   ============================================================ */
+
+:root,
+[data-theme="dark"] {
+  /* Surfaces */
+  --ink: #07110F;
+  --surface-deep: #0D1B18;
+  --surface-raised: #12231F;
+  --surface-overlay: rgba(13, 27, 24, 0.88);
+
+  /* Text */
+  --text-primary: #F2F6F3;
+  --text-secondary: #A9B7B1;
+  --text-muted: #5E7365;
+
+  /* Borders */
+  --border-default: #1C2E27;
+  --border-subtle: #14241D;
+
+  /* Semantic */
+  --route-safe: #6EE7C8;
+  --route-safe-dim: rgba(110, 231, 200, 0.1);
+  --atmo-cyan: #8DE7F2;
+  --atmo-cyan-dim: rgba(141, 231, 242, 0.1);
+  --caution: #FFC46B;
+  --caution-dim: rgba(255, 196, 107, 0.1);
+  --high-risk: #FF7B73;
+  --high-risk-dim: rgba(255, 123, 115, 0.1);
+
+  /* Charts */
+  --chart-bg: #0D1B18;
+  --chart-text: #A9B7B1;
+  --chart-grid: #1C2E27;
+}
+
+[data-theme="light"] {
+  /* Surfaces */
+  --ink: #FFFFFF;
+  --surface-deep: #F4F6F5;
+  --surface-raised: #FFFFFF;
+  --surface-overlay: rgba(255, 255, 255, 0.92);
+
+  /* Text */
+  --text-primary: #111513;
+  --text-secondary: #5F6B66;
+  --text-muted: #8A9590;
+
+  /* Borders */
+  --border-default: #DCE3DF;
+  --border-subtle: #EDF0EE;
+
+  /* Semantic — adjusted for light-background contrast */
+  --route-safe: #0FA87A;
+  --route-safe-dim: rgba(15, 168, 122, 0.08);
+  --atmo-cyan: #0891B2;
+  --atmo-cyan-dim: rgba(8, 145, 178, 0.08);
+  --caution: #D97706;
+  --caution-dim: rgba(217, 119, 6, 0.06);
+  --high-risk: #DC2626;
+  --high-risk-dim: rgba(220, 38, 38, 0.06);
+
+  /* Charts */
+  --chart-bg: #FFFFFF;
+  --chart-text: #5F6B66;
+  --chart-grid: #EDF0EE;
+}
+
+/* ── Typography ── */
+:root {
+  --font-display: 'Inter', system-ui, sans-serif;
+  --font-ui: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 3.5rem;
+  --text-5xl: 4.5rem;
+  --text-6xl: 6rem;
+
+  /* Spacing */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-8: 3rem;
+  --sp-10: 4rem;
+  --sp-12: 6rem;
+  --sp-16: 8rem;
+  --sp-24: 12rem;
+  --sp-32: 16rem;
+
+  /* Structural — no border radius, sharp interface */
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-full: 0px;
+
+  /* Z-index */
+  --z-base: 0;
+  --z-floating: 100;
+  --z-nav: 500;
+  --z-modal: 1000;
+
+  /* Nav height — single source of truth */
+  --nav-height: 57px;
+}
